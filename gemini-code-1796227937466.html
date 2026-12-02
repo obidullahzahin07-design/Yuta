@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD. Abu Obidullah Zahin - Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        nav {
+            background: #1e293b;
+            color: #fff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #38bdf8;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #fff;
+            text-align: center;
+            gap: 40px;
+        }
+
+        .hero-img img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #38bdf8;
+            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+        }
+
+        .hero-text {
+            max-width: 600px;
+            text-align: left;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .hero-text h3 {
+            font-size: 1.3rem;
+            color: #38bdf8;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .hero-text p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #0284c7;
+            color: #fff;
+        }
+
+        /* Container & Sections */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #1e293b;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 4px;
+            background: #38bdf8;
+            display: block;
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        /* About & Cards */
+        .about-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .about-card p {
+            font-size: 1.05rem;
+            color: #475569;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid #38bdf8;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card i {
+            font-size: 2rem;
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e293b;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 15px 20px;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .hero-text {
+                text-align: center;
+            }
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">ZAHIN.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#family">Family & Origin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-img">
+            <!-- Tomar chobi-ti 'zahin.jpg' name save kore ei folder-e rakhbe -->
+            <img src="zahin.jpg" alt="MD. Abu Obidullah Zahin">
+        </div>
+        <div class="hero-text">
+            <h3>Hello, I'm</h3>
+            <h1>MD. Abu Obidullah Zahin</h1>
+            <p><strong>Title:</strong> Student | Rajshahi Cantonment Public School and College</p>
+            <a href="#about" class="btn">Know More About Me</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                <p>
+                    My name is <strong>Abu Obidullah Zahin</strong>. Currently, I am a dedicated student at <strong>Rajshahi Cantonment Public School and College</strong>. I hail from the beautiful area of <strong>Dayarampur, Natore</strong>. Coming from an academic-oriented family, I am passionate about learning, personal growth, and building a bright future.
+                </p>
+            </div>
+        </section>
+
+        <!-- Details Grid -->
+        <div class="info-grid">
+            
+            <!-- Education Card -->
+            <div class="card" id="education">
+                <i class="fas fa-graduation-cap"></i>
+                <h4>Education</h4>
+                <p><strong>Current Status:</strong> Student</p>
+                <p><strong>Institution:</strong> Rajshahi Cantonment Public School and College</p>
+            </div>
+
+            <!-- Family Card -->
+            <div class="card" id="family">
+                <i class="fas fa-users"></i>
+                <h4>Family Background</h4>
+                <p><strong>Father:</strong> Md. Alamgir Kabir <br><small>(Assistant Professor, Bagatipara Mohila Degree College)</small></p>
+                <p style="margin-top: 8px;"><strong>Mother:</strong> MST Khaleda Pervin <br><small>(Lecturer, Bagatipara Mohila Degree College)</small></p>
+                <p style="margin-top: 8px;"><strong>Siblings:</strong> 1 Brother & 1 Sister</p>
+            </div>
+
+            <!-- Hometown Card -->
+            <div class="card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Hometown</h4>
+                <p><strong>Village/Area:</strong> Dayarampur</p>
+                <p><strong>District:</strong> Natore, Bangladesh</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MD. Abu Obidullah Zahin. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
